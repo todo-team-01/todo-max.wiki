@@ -6,7 +6,7 @@
 - [주문 API](https://github.com/kiosk-max-06/kiosk-max/wiki/%EC%A3%BC%EB%AC%B8-api)
 
 # 🐬 Database
-- [ERD Diagram](https://github.com/kiosk-max-06/kiosk-max/wiki/ERD)
+- [ERD Diagram](https://github.com/todo-team-01/todo-max/wiki/ERD#my-sql-workbench)
 - [DDL](https://github.com/kiosk-max-06/kiosk-max/wiki/DDL)
 
 # ⚒️ Infra
