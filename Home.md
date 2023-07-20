@@ -33,10 +33,6 @@
 <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat&logo=Webpack&logoColor=white"/>
 <img src="https://img.shields.io/badge/VisualStudioCode-007ACC?style=flat&logo=VisualStudioCode&logoColor=white"/>
 
-
-## ⚒️ Project Infra 구조
-![image](https://user-images.githubusercontent.com/75569293/249665263-cb91e160-0591-41dd-9fb6-36e1390cbb13.png)
-
 ## Ground Rules
 
 우리끼리 지켜야하는 약속 + 공감대
