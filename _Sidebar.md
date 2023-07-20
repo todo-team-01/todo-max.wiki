@@ -17,6 +17,8 @@
 [⚡️ 7월 11일 스크럼](https://github.com/todo-team-01/todo-max/wiki/%E2%9A%A1%EF%B8%8F-7%EC%9B%94-11%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
 [⚡️ 7월 12일 스크럼](https://github.com/todo-team-01/todo-max/wiki/%E2%9A%A1%EF%B8%8F-7%EC%9B%94-12%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
 [⚡️ 7월 13일 스크럼](https://github.com/todo-team-01/todo-max/wiki/%E2%9A%A1%EF%B8%8F-7%EC%9B%94-13%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
+[⚡️ 7월 14일 스크럼](https://github.com/todo-team-01/todo-max/wiki/%E2%9A%A1%EF%B8%8F-7%EC%9B%94-14%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
+
 ## 2주차
 [⚡️ 6월 26일 스크럼](https://github.com/kiosk-max-06/kiosk-max/wiki/%E2%9A%A1%EF%B8%8F-6%EC%9B%94-26%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
 [⚡️ 6월 27일 스크럼](https://github.com/kiosk-max-06/kiosk-max/wiki/%E2%9A%A1%EF%B8%8F-6%EC%9B%94-27%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
