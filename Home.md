@@ -1,4 +1,4 @@
-# kiosk-max
+# todo-max
 
 ## Members
 
