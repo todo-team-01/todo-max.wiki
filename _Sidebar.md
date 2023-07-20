@@ -9,7 +9,7 @@
 
 
 # Database
-- [ERD Diagram](https://github.com/todo-team-01/todo-max/wiki/ERD#my-sql-workbench)
+- [ERD Diagram](https://github.com/todo-team-01/todo-max/wiki/ERD)
 - [DDL](https://github.com/todo-team-01/todo-max/wiki/DDL)
 
 
