@@ -190,7 +190,7 @@ export const useOutsideClick = ({ ref, callback }: UseOutsideClickProps) => {
 ```
 
 ## 사용 예시
-- 칼럼 제목 수정 텍스트 필드 외의 다른 곳을 클릭할 때 onUpdateName을 실행하여 수정 사항을 반영한다.
+- 칼럼 제목 수정 텍스트 필드 외의 다른 곳을 클릭할 때 onUpdateName을 실행하여 수정 사항을 반영합니다.
 
 ```ts
   const inputRef = useRef<HTMLInputElement>(null);
