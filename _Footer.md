@@ -60,6 +60,20 @@ const moveCard = useCallback(
 );
 ```
 해당 함수를 `CloneCard` 컴포넌트 내에 위 함수를 onMouseMove를 했습니다.<br>
+이 과정에서 mouseMove Event가 적용되는 속도 보다 빠르게 마우스를 움직이게 되면 마우스가 CloneCard 영역을 벗어나게 되어 더 이상 Event가 적용 안되는 문제였습니다.
+
+## 어떻게 해결 했는가?
+```ts
+useEffect(() => {
+  window.addEventListener("mousemove", moveCard);
+
+  return () => {
+    window.removeEventListener("mousemove", moveCard);
+  };
+}, [moveCard]);
+```
+CloneCard에 event를 적용하며 해결하고 싶었지만 해결하지 못했습니다. <br>
+그래서 마우스가 영역을 벗어날수없는 전역에 mousemMove 이벤트를 걸었습니다.
 
 
 ## 개선 전/후
