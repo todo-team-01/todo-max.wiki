@@ -32,7 +32,7 @@ COLLATE = utf8mb4_0900_ai_ci;
 CREATE TABLE IF NOT EXISTS `TODO`.`card` (
   `id` BIGINT NOT NULL AUTO_INCREMENT,
   `title` VARCHAR(50) NOT NULL,
-  `content` VARCHAR(50) NOT NULL,
+  `content` VARCHAR(500) NOT NULL,
   `column_id` BIGINT NOT NULL,
   `position` BIGINT NOT NULL,
   PRIMARY KEY (`id`),
