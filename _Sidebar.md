@@ -1,5 +1,5 @@
 # 🎬 기능 데모
-- [기능 데모](https://github.com/kiosk-max-06/kiosk-max/wiki/%EA%B8%B0%EB%8A%A5%EB%8D%B0%EB%AA%A8)
+- [기능 데모](https://github.com/todo-team-01/todo-max/wiki/%EA%B8%B0%EB%8A%A5-%EB%8D%B0%EB%AA%A8-%EC%98%81%EC%83%81)
 
 
 # API DOCS
