@@ -30,3 +30,4 @@
 [🌞 7월 18일 화요일](https://github.com/todo-team-01/todo-max/wiki/%E2%9A%A1%EF%B8%8F-7%EC%9B%94-18%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
 [🌞 7월 19일 수요일](https://github.com/todo-team-01/todo-max/wiki/%E2%9A%A1%EF%B8%8F-7%EC%9B%94-19%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
 [🌞 7월 20일 목요일](https://github.com/todo-team-01/todo-max/wiki/%E2%9A%A1%EF%B8%8F-7%EC%9B%94-20%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
+[🌞 7월 21일 금요일](https://github.com/todo-team-01/todo-max/wiki/%E2%9A%A1%EF%B8%8F-7%EC%9B%94-21%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)<br>
