@@ -90,3 +90,5 @@ https://github.com/todo-team-01/todo-max/assets/41321198/67851a25-05f2-4cc3-a531
 https://github.com/todo-team-01/todo-max/assets/41321198/aacbc973-df32-4828-a503-57e4fe48b281
 
 </details>
+
+## 해당 PR : [링크](https://github.com/todo-team-01/todo-max/pulls?q=is%3Apr+is%3Aclosed)
