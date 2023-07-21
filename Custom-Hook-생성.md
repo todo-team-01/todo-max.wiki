@@ -122,6 +122,9 @@ export const http = {
 - 새로운 카드 추가, 카드 수정
 
 ```ts
+  const [title, setTitle] = useState(cardData?.cardTitle || "");
+  const [content, setContent] = useState(cardData?.cardContent || "");
+
   const { fetch: fetchAdd } = useFetch({
     url: "/api/cards",
     method: "post",
