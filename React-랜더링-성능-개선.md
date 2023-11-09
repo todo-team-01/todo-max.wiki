@@ -95,3 +95,4 @@ https://github.com/todo-team-01/todo-max/assets/41321198/aacbc973-df32-4828-a503
 </details>
 
 ## 해당 PR : [링크](https://github.com/todo-team-01/todo-max/pull/74)
+- https://github.com/todo-team-01/todo-max/pull/74
